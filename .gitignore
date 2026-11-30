@@ -28,6 +28,8 @@ build/
 *.sqlite3
 *.dump
 *.bak
+*.backup
+backups/
 
 # VS Code / sistema
 .vscode/
