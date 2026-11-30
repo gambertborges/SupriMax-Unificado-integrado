@@ -1,0 +1,35 @@
+# Dependências
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Ambientes Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Variáveis e credenciais locais
+.env
+.env.*
+!.env.example
+frontend/.env.local
+backend/.env
+
+# Builds e arquivos temporários
+frontend/dist/
+dist/
+build/
+*.log
+*.tmp
+
+# Banco, dumps e arquivos locais
+*.sqlite
+*.sqlite3
+*.dump
+*.bak
+
+# VS Code / sistema
+.vscode/
+.DS_Store
+Thumbs.db
